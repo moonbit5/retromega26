@@ -246,9 +246,9 @@ FocusScope {
         "gba"          : "#1A237E", // Deep Violet
         "gbc1"         : "#AD1457", // Muted Raspberry
         "gbc"          : "#4A148C", // Plum
-        "pcengine"     : "#BF6E4E", // Burnt Orange
+        "pcengine"     : "#004D40",
         "tg16"         : "#BF6E4E",
-        "nes"          : "#A14E68", // Dusty Rose/Mauve
+        "nes"          : "#B71C1C", 
         "n64"          : "#C65A5A", // Soft Brick
         "nds"          : "#BC9E30", // Raw Sienna
         "psx"          : "#9E8E50", // Muted Brass
@@ -279,9 +279,9 @@ FocusScope {
         "gba"          : "#000151", // Light Mauve
         "gbc1"         : "#F48FB1", // Flamingo
         "gbc"          : "#21005D",
-        "pcengine"     : "#FFCCBC", // Apricot
+        "pcengine"     : "#00201A",
         "tg16"         : "#FFCCBC",
-        "nes"          : "#F4B5C6", // Dusty Pink
+        "nes"          : "#410002", 
         "n64"          : "#FFBABA", // Pale Red
         "nds"          : "#FFF59D", // Pale Gold
         "psx"          : "#E6EE9C", // Pale Olive
