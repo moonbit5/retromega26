@@ -163,7 +163,7 @@ Item {
 
         Rectangle {
             id: background
-            color: theme.background
+            color: currentTheme === 'dark' ? "transparent" : theme.background
             anchors.fill: parent
         }
         

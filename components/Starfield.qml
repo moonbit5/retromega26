@@ -3,6 +3,8 @@ import QtQuick 2.15
 Item {
     id: root
     property bool running: true
+    property alias speedMultiplier: shader.speedMultiplier
+    property alias starDensity: shader.starDensity
     anchors.fill: parent
 
     ShaderEffect {
