@@ -158,19 +158,19 @@ ListView {
                     NumberAnimation { properties: "scale, opacity"; easing.type: Easing.InOutCubic; duration: 225  }
                 }
                 
-                Image {
-                    id: menu_mask
+                //Image {
+                    //id: menu_mask
                     //width: 136
-                    width: layoutScreen.height * 0.283333
-                    height: layoutScreen.height
-                    anchors.top: parent.top
-                    anchors.right: parent.right
-                    anchors.leftMargin: 0
-                    anchors.topMargin: -55
-                    anchors.rightMargin: 70
-                    z: 0
-                    source: "../assets/images/menu-side-2.png"
-                }
+                    //width: layoutScreen.height * 0.283333
+                    //height: layoutScreen.height
+                    //anchors.top: parent.top
+                    //anchors.right: parent.right
+                    //anchors.leftMargin: 0
+                    //anchors.topMargin: -55
+                    //anchors.rightMargin: 70
+                    //z: 0
+                    //source: "../assets/images/menu-side-2.png"
+                //}
 
                 Rectangle {
 
@@ -240,7 +240,7 @@ ListView {
                 Text {
                     id: title
                     text: modelData.name
-                    font.pixelSize: 36
+                    font.pixelSize: 30
                     font.letterSpacing: letterSpacing(modelData.name)
                     font.bold: true       
                     color: itemTextColor
