@@ -65,7 +65,10 @@ Item {
     Rectangle {
         id: rect
         anchors.fill: parent
-        color: currentHomeIndex == 0 ? "#FEFEFE" : "transparent"
+        color: {
+            if (currentTheme === 'dark') return "transparent"
+            return currentHomeIndex == 0 ? "#FEFEFE" : "transparent"
+        }
     }
 
     HeaderHome {

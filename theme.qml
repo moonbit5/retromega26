@@ -177,12 +177,26 @@ FocusScope {
     property var systemColor: {
         if (currentPage === 'GamesPage') {
             return systemColors[currentCollection.shortName] || "#000000" 
+        } else if (currentPage === 'HomePage' && currentHomeIndex == 0) {
+            return systemColors[allSystems.get(currentCollectionIndex).shortName] || "#000000"
         } else {
             if (currentTheme == 'dark') {
                 return "#ffffff"
             } else {
                 return "#000000"
             }
+        }
+    }
+
+    property var backgroundColor: {
+        if (currentTheme === 'light') return lightTheme.background
+
+        if (currentPage === 'GamesPage') {
+            return systemColors[currentCollection.shortName] || darkTheme.background
+        } else if (currentPage === 'HomePage' && currentHomeIndex == 0) {
+            return systemColors[allSystems.get(currentCollectionIndex).shortName] || darkTheme.background
+        } else {
+            return darkTheme.background
         }
     }
 
@@ -479,12 +493,23 @@ FocusScope {
     // Primary UI
     Rectangle {
         id: app
-        color: theme.background
+        color: backgroundColor
+        Behavior on color { ColorAnimation { duration: 335 } }
         width: layoutScreen.width
         height: layoutScreen.height
         anchors.top: parent.top
 
-
+        Components.Starfield {
+            id: background_starfield
+            anchors.fill: parent
+            z: -1
+            opacity: (currentTheme === "dark" && !isDimmed) ? 0.4 : 0.0
+            running: opacity > 0
+            visible: opacity > 0
+            speedMultiplier: 1.0
+            starDensity: 0.95
+            Behavior on opacity { NumberAnimation { duration: 500 } }
+        }
 
         // Home Page
         Components.HomePage {

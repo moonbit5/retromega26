@@ -80,9 +80,10 @@ ListView {
         anchors.left: parent.left
         anchors.topMargin: -55
         z: -1
+        color: currentTheme === 'dark' ? "transparent" : (systemColors[allSystems.get(currentIndex).shortName] ?? systemColors["default"])
         Behavior on bgIndex {
             ColorAnimation {
-                target: systemsBackground; property: "color"; to: systemColors[allSystems.get(currentIndex).shortName] ?? systemColors["default"]; duration: 335
+                target: systemsBackground; property: "color"; to: currentTheme === 'dark' ? "transparent" : (systemColors[allSystems.get(currentIndex).shortName] ?? systemColors["default"]); duration: 335
             }
         }
         transitions: Transition {

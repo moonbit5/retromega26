@@ -102,7 +102,7 @@ Item {
     * Background
     */
     Rectangle {
-        color: theme.background
+        color: currentTheme === 'dark' ? "transparent" : theme.background
         anchors.fill: parent
         opacity: 1.0    
     }
@@ -423,7 +423,7 @@ Item {
 
 
         Rectangle {
-            color: theme.background
+            color: currentTheme === 'dark' ? "transparent" : theme.background
             anchors.fill: parent
             opacity: 1.0
         }
